@@ -1,0 +1,28 @@
+.container{
+  height: 200px;
+  box-shadow: 5px 5px grey;
+  width: 90%;
+  border-radius: 7px;
+  margin-top: 20px;
+  transition:0.4s ease-in-out;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  margin-left: 5%;
+}
+.container:hover{
+  background: lightsteelblue;
+  z-index: 1;
+  transform: scale(1.01);
+}
+
+.card1{
+  background: rgb(255, 153, 0);
+}
+.card2{
+  background: rgb(255, 0, 123);
+}
+.card3{
+  background: rgb(0, 149, 255);
+}
